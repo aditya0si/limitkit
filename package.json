@@ -1,0 +1,16 @@
+{
+  "name": "limitkit",
+  "version": "0.1.0",
+  "description": "In-memory rate limiters behind one asynchronous contract",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  }
+}
