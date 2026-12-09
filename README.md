@@ -141,3 +141,12 @@ console.log(await limiter.acquire("b")); // { allowed: true, remaining: 1, reset
 ## License
 
 MIT.
+
+## Provenance
+
+Built by an AI delivery pipeline: the specification, checklist and builder reference in
+`spec/` were written by **gpt-6.2-sol** (ChatGPT seat, Codex Responses transport); the
+implementation was written by **deepseek-v4.1-flash** running on OpenCode Go; the code was
+graded by **gemini-4-hydrogen-high** through the Antigravity CLI, and every test count in
+this README was produced by an independent gatekeeper run, not by the builder's own report.
+Review findings that were verified false are recorded rather than silently dropped.
